@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 import Nav from "@/components/Nav";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Careers Hunter",
@@ -33,6 +34,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <Nav />
         <main className="flex-1">{children}</main>
+        <Analytics />
       </body>
     </html>
   );
